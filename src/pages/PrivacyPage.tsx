@@ -24,7 +24,7 @@ export function PrivacyPage() {
         </h1>
 
         <p className="mt-4 text-[1.125rem] leading-[1.65] text-[#2A1140] max-w-[68ch]">
-          {siteConfig.legalName} (trading as {siteConfig.brandName}) respects your right to privacy. This page explains in plain English how we collect, use, store and protect your personal information, guided by the Australian Privacy Principles under the Privacy Act 1988 (Cth).
+          {siteConfig.legalName} (“{siteConfig.brandName}”) respects your right to privacy. This page explains in plain English how we collect, use, store and protect your personal information, guided by the Australian Privacy Principles under the Privacy Act 1988 (Cth).
         </p>
 
         <div className="mt-10 space-y-10 max-w-[68ch] text-[1.125rem] leading-[1.65] text-[#2A1140]">

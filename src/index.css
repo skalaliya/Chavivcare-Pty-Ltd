@@ -1,7 +1,8 @@
 @import "tailwindcss";
+@import "@fontsource-variable/figtree";
 
 @theme {
-  --font-sans: "Figtree", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Figtree Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   --color-royal: #5E268B;
   --color-deep-violet: #491974;
@@ -58,48 +59,27 @@
   }
 }
 
-/* Gentle hero entrance: ribbon draws in, stars fade up.
-   Content never depends on animation to be visible. */
-@keyframes ribbonDraw {
+/* Gentle hero entrance. Everything is fully visible without animation. */
+@keyframes heroRise {
   from {
-    stroke-dashoffset: 960;
-  }
-  to {
-    stroke-dashoffset: 0;
+    transform: translateY(12px);
   }
 }
 
-@keyframes starFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero-ribbon-path {
-  stroke-dasharray: 960;
-  stroke-dashoffset: 0;
-  animation: ribbonDraw 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+.hero-ribbon {
+  animation: heroRise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
 .hero-star {
-  animation: starFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation: heroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s backwards;
 }
 
 .hero-star-delay-1 {
-  animation-delay: 0.25s;
+  animation-delay: 0.45s;
 }
 
 .hero-star-delay-2 {
-  animation-delay: 0.42s;
-}
-
-.hero-star-delay-3 {
-  animation-delay: 0.58s;
+  animation-delay: 0.6s;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -107,22 +87,10 @@
     scroll-behavior: auto;
   }
 
-  .hero-ribbon-path,
-  .hero-star,
-  .hero-star-delay-1,
-  .hero-star-delay-2,
-  .hero-star-delay-3 {
-    animation: none !important;
-    stroke-dashoffset: 0 !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
+    transition: none !important;
+    animation: none !important;
   }
 }

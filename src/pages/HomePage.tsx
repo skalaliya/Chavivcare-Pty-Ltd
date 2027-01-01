@@ -1,4 +1,4 @@
-import { ArrowRight, Briefcase, Compass, Home as HomeIcon, Lightbulb } from 'lucide-react';
+import { ArrowRight, Briefcase, Clock, Compass, Home as HomeIcon, Lightbulb, Map, MapPin } from 'lucide-react';
 import { ClosingCtaBand } from '../components/ClosingCtaBand';
 import { HeroIllustration, IllustrationSlot } from '../components/Illustrations';
 import { TestimonialsSection } from '../components/TestimonialsSection';
@@ -82,14 +82,19 @@ export function HomePage() {
         className="bg-[#F4EDFA] border-y border-[#E3D8EE]"
       >
         <div className="mx-auto max-w-[1120px] px-5 sm:px-8 py-6 sm:py-7">
-          <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 text-[1.0625rem] font-medium text-[#2A1140]">
-            <li className="md:pr-6 md:border-r md:border-[#D9C9E8]">
+          <ul className="grid grid-cols-1 md:grid-cols-[auto_auto_auto] md:justify-between gap-4 md:gap-8 text-[1.0625rem] font-medium text-[#2A1140]">
+            <li className="md:pr-8 md:border-r md:border-[#D9C9E8]">
+              <Map className="mr-2.5 inline w-5 h-5 text-[#028D98]" strokeWidth={1.75} aria-hidden="true" />
               {siteConfig.serviceArea}
             </li>
-            <li className="md:pr-6 md:border-r md:border-[#D9C9E8]">
+            <li className="md:pr-8 md:border-r md:border-[#D9C9E8]">
+              <Clock className="mr-2.5 inline w-5 h-5 text-[#028D98]" strokeWidth={1.75} aria-hidden="true" />
               After-hours and 24/7 support if required
             </li>
-            <li>Based in {siteConfig.officeSuburb}</li>
+            <li>
+              <MapPin className="mr-2.5 inline w-5 h-5 text-[#028D98]" strokeWidth={1.75} aria-hidden="true" />
+              Based in {siteConfig.officeSuburb}
+            </li>
           </ul>
           <p className="mt-3.5 text-[0.9375rem] leading-[1.5] text-[#5B4B6B]">
             {siteConfig.emergencyNotice}

@@ -113,6 +113,7 @@ export function AppLink({ to, onClick, children, ...rest }: AppLinkProps) {
     if (onClick) onClick(event);
     if (
       event.defaultPrevented ||
+      rest.target === '_blank' ||
       event.button !== 0 ||
       event.metaKey ||
       event.altKey ||

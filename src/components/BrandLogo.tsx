@@ -14,13 +14,15 @@ export function BrandLogo({ variant = 'header' }: BrandLogoProps) {
 
   const sizeClasses =
     variant === 'header'
-      ? 'h-[52px] md:h-[64px] w-auto'
-      : 'h-[52px] sm:h-[56px] w-auto';
+      ? 'h-[56px] md:h-[76px] w-auto'
+      : 'h-[72px] w-auto';
 
   const content = showImage ? (
     <img
       src={siteConfig.logoSrc!}
       alt={siteConfig.brandName}
+      width={786}
+      height={464}
       onError={() => setImageError(true)}
       className={`${sizeClasses} object-contain block`}
     />

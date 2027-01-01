@@ -40,8 +40,8 @@ export function ContactPage() {
 
   const [name, setName] = useState('');
   const [contactMethod, setContactMethod] = useState('');
-  const [callerRole, setCallerRole] = useState(callerRoleOptions[0]);
-  const [helpTopic, setHelpTopic] = useState(helpOptions[0]);
+  const [callerRole, setCallerRole] = useState('');
+  const [helpTopic, setHelpTopic] = useState('');
   const [message, setMessage] = useState('');
   const [privacyConsent, setPrivacyConsent] = useState(false);
 
@@ -155,7 +155,7 @@ export function ContactPage() {
                 Call us
               </h2>
               <p className="mt-2 text-[1.0625rem] text-[#5B4B6B]">
-                Tap below to call our team directly.
+                Tap below to call us directly.
               </p>
 
               <a
@@ -248,6 +248,16 @@ export function ContactPage() {
             <p className="mt-2 text-[1.0625rem] text-[#5B4B6B]">
               Fields marked with (required) must be filled in.
             </p>
+
+            {!siteConfig.contactFormConnected && submitStatus === 'idle' && (
+              <p className="mt-4 rounded-[12px] bg-[#E6F5F6] px-4 py-3 text-[1.0625rem] text-[#2A1140]">
+                Our online form isn&apos;t connected yet. For now, please call{' '}
+                <a href={siteConfig.phoneHref} className="font-semibold text-[#0B6B74] underline underline-offset-4">
+                  {siteConfig.phoneDisplay}
+                </a>
+                .
+              </p>
+            )}
 
             {/* Screen-reader & visible error summary */}
             {errorList.length > 0 && (
@@ -402,6 +412,7 @@ export function ContactPage() {
                   onChange={(e) => setCallerRole(e.target.value)}
                   className="mt-2 block w-full min-h-[48px] rounded-[12px] border border-[#857399] bg-white px-4 py-3 text-[1.125rem] text-[#2A1140]"
                 >
+                  <option value="">Please choose</option>
                   {callerRoleOptions.map((option) => (
                     <option key={option} value={option}>
                       {option}
@@ -425,6 +436,7 @@ export function ContactPage() {
                   onChange={(e) => setHelpTopic(e.target.value)}
                   className="mt-2 block w-full min-h-[48px] rounded-[12px] border border-[#857399] bg-white px-4 py-3 text-[1.125rem] text-[#2A1140]"
                 >
+                  <option value="">Please choose</option>
                   {helpOptions.map((option) => (
                     <option key={option} value={option}>
                       {option}
@@ -480,9 +492,11 @@ export function ContactPage() {
                     I agree that {siteConfig.brandName} may use these details to respond to my enquiry, as set out on the{' '}
                     <AppLink
                       to="/privacy"
+                      target="_blank"
                       className="font-semibold text-[#5E268B] hover:text-[#491974] underline underline-offset-4"
                     >
                       Privacy page
+                      <span className="sr-only"> (opens in a new tab)</span>
                     </AppLink>
                     . <span className="text-[#5B4B6B]">(required)</span>
                   </label>

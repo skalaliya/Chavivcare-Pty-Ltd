@@ -39,6 +39,8 @@ export interface SiteConfig {
     /** While null, Instagram icon and link are hidden. */
     instagram: string | null;
   };
+  /** Set to true only once submitContactEnquiry really delivers messages. */
+  contactFormConnected: boolean;
   /** While "pending", show registrationPendingText in the FAQ and footer. */
   registrationStatus: 'pending' | 'registered';
   registrationPendingText: string;
@@ -104,6 +106,7 @@ export const siteConfig: SiteConfig = {
     facebook: null,
     instagram: null,
   },
+  contactFormConnected: false,
   registrationStatus: 'pending',
   registrationPendingText: 'Our application for NDIS registration is in progress.',
   showSIL: false,

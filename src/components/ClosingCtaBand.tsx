@@ -10,26 +10,23 @@ export function ClosingCtaBand() {
     >
       {/* Signature upward ribbon curve (used only in Hero and this closing CTA band) */}
       <svg
-        viewBox="0 0 1440 360"
+        viewBox="840 0 600 360"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
-        preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-0 h-full w-full"
+        preserveAspectRatio="xMaxYMid slice"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden h-full w-[42%] lg:block"
       >
         <defs>
-          <linearGradient id="chavivCtaRibbon" x1="0" y1="320" x2="1440" y2="30" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#9A50A0" stopOpacity="0.45" />
-            <stop offset="52%" stopColor="#028D98" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#F2A137" stopOpacity="0.35" />
+          <linearGradient id="chavivCtaRibbon" x1="850" y1="330" x2="1440" y2="30" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#9A50A0" stopOpacity="1" />
+            <stop offset="52%" stopColor="#028D98" stopOpacity="1" />
+            <stop offset="100%" stopColor="#F2A137" stopOpacity="1" />
           </linearGradient>
         </defs>
         <path
-          d="M-60 330 C280 355, 580 265, 890 175 C1120 108, 1290 54, 1500 18"
-          stroke="url(#chavivCtaRibbon)"
-          strokeWidth="16"
-          strokeLinecap="round"
-          fill="none"
+          d="M920 322 C1100 340 1270 250 1460 20 L1460 70 C1300 270 1110 360 920 322 Z"
+          fill="url(#chavivCtaRibbon)"
         />
         {/* Four-point warm gold stars */}
         <path

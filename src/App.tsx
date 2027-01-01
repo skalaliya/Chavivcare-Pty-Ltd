@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { AboutPage } from './pages/AboutPage';
@@ -10,7 +11,15 @@ import { ServicesPage } from './pages/ServicesPage';
 import { RouterProvider, useRouter } from './router/RouterContext';
 
 function PageSwitch() {
-  const { pathname } = useRouter();
+  const { pathname, hash } = useRouter();
+  const previousPath = useRef(pathname);
+
+  // Move focus to the new page so keyboard and screen reader users know it changed.
+  useEffect(() => {
+    if (previousPath.current === pathname) return;
+    previousPath.current = pathname;
+    if (!hash) document.getElementById('main-content')?.focus({ preventScroll: true });
+  }, [pathname, hash]);
 
   switch (pathname) {
     case '/':
