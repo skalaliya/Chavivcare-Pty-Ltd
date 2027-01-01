@@ -17,6 +17,7 @@ npm run build    # output in dist/
 
 ## Before launch
 
+- Remove the `X-Robots-Tag` header from `vercel.json`. It keeps the draft out of search engines.
 - Connect the contact form, then set `contactFormConnected` to `true`.
 - Add the business email, office days and director roles.
 - Have the Privacy and Feedback pages reviewed, then remove their draft notes.
