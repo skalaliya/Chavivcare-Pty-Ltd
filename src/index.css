@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-royal: #5E268B;
+  --color-deep-violet: #491974;
+  --color-night-violet: #2E1050;
+  --color-logo-teal: #028D98;
+  --color-deep-teal: #0B6B74;
+  --color-warm-gold: #F2A137;
+  --color-orchid: #9A50A0;
+
+  --color-warm-white: #FFFBF5;
+  --color-pale-lilac: #F4EDFA;
+  --color-pale-teal: #E6F5F6;
+
+  --color-ink: #2A1140;
+  --color-ink-muted: #5B4B6B;
+  --color-field-border: #857399;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 100%;
+    scroll-behavior: smooth;
+    background-color: #FFFBF5;
+    color: #2A1140;
+  }
+
+  body {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    background-color: #FFFBF5;
+    color: #2A1140;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    color: #491974;
+  }
+
+  :focus-visible {
+    outline: 3px solid #5E268B;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  .focus-on-dark:focus-visible {
+    outline: 3px solid #F2A137;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* Gentle hero entrance: ribbon draws in, stars fade up.
+   Content never depends on animation to be visible. */
+@keyframes ribbonDraw {
+  from {
+    stroke-dashoffset: 960;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes starFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-ribbon-path {
+  stroke-dasharray: 960;
+  stroke-dashoffset: 0;
+  animation: ribbonDraw 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-star {
+  animation: starFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.hero-star-delay-1 {
+  animation-delay: 0.25s;
+}
+
+.hero-star-delay-2 {
+  animation-delay: 0.42s;
+}
+
+.hero-star-delay-3 {
+  animation-delay: 0.58s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-ribbon-path,
+  .hero-star,
+  .hero-star-delay-1,
+  .hero-star-delay-2,
+  .hero-star-delay-3 {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

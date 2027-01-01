@@ -1,0 +1,6 @@
+{
+  "name": "ChavivCare",
+  "description": "ChavivCare supports people with disability across Greater Sydney and regional NSW, based in Seven Hills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
