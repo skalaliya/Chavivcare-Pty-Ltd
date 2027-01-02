@@ -91,13 +91,13 @@ export const siteConfig: SiteConfig = {
   directors: [
     {
       name: 'Innocent Biradee',
-      role: null,
+      role: 'Director',
       bio: null,
       photoUrl: null,
     },
     {
       name: 'Yirabari Innocent Biradee',
-      role: null,
+      role: 'Director',
       bio: null,
       photoUrl: null,
     },
