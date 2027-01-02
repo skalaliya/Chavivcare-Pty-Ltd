@@ -96,7 +96,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       name: 'Yirabari Innocent Biradee',
-      role: 'Director',
+      role: 'Director, Registered Nurse',
       bio: null,
       photoUrl: null,
     },

@@ -39,14 +39,12 @@ export function getServiceCategories(): ServiceCategory[] {
       name: 'Complex and high-intensity personal care',
       description:
         'Careful, attentive personal support for people who have higher or more complex daily care needs.',
-      availabilityNote: 'Ask us about availability',
     },
     {
       id: 'community-nursing-care',
       name: 'Community nursing care',
       description:
         'Health and nursing care provided at home to support your wellbeing and everyday comfort.',
-      availabilityNote: 'Ask us about availability',
     },
   ];
 
@@ -191,7 +189,7 @@ export function getServicesFaq(): FaqItem[] {
       id: 'supports',
       question: 'What support do you offer?',
       answer:
-        'We help with personal care, household tasks, transport, community and group activities, everyday skills, life changes, and finding and keeping a job.',
+        'We help with personal care, community nursing, high-intensity care, household tasks, transport, community and group activities, everyday skills, life changes, and finding and keeping a job.',
     },
     {
       id: 'who',
@@ -225,7 +223,7 @@ export function getServicesFaq(): FaqItem[] {
       id: 'nursing',
       question: 'Do you provide community nursing or high-intensity care?',
       answer:
-        'Please call us to ask about availability. We will talk through what you need before we agree to any support.',
+        'Yes. One of our directors, Yirabari Innocent Biradee, is a registered nurse. Call us to talk through what you need, so we can plan the right support together.',
     },
     {
       id: 'third-party-contact',
