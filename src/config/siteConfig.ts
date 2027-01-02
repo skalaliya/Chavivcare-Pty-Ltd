@@ -28,9 +28,8 @@ export interface SiteConfig {
   officeAddress: string;
   officeSuburb: string;
   officeMapSearchUrl: string;
-  /** Days are not confirmed yet; do not add days until confirmed. */
-  officeHours: string;
-  supportHours: string;
+  openingHours: string;
+  openingHoursShort: string;
   serviceArea: string;
   directors: DirectorProfile[];
   social: {
@@ -85,8 +84,8 @@ export const siteConfig: SiteConfig = {
   officeSuburb: 'Seven Hills',
   officeMapSearchUrl:
     'https://www.google.com/maps/search/?api=1&query=Unit+6%2C+35+Abigail+Street%2C+Seven+Hills+NSW+2147',
-  officeHours: '9:00 am to 6:00 pm',
-  supportHours: 'Support is available after hours and 24/7 if required',
+  openingHours: 'Open 24 hours a day, 7 days a week, including overnight',
+  openingHoursShort: 'Open 24/7, including overnight',
   serviceArea: 'Greater Sydney and regional NSW',
   directors: [
     {

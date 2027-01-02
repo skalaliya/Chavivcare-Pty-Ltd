@@ -188,15 +188,32 @@ export function getServicesFaq(): FaqItem[] {
 
   return [
     {
+      id: 'supports',
+      question: 'What support do you offer?',
+      answer:
+        'We help with personal care, household tasks, transport, community and group activities, everyday skills, life changes, and finding and keeping a job.',
+    },
+    {
+      id: 'who',
+      question: 'Who do you support?',
+      answer:
+        'We support people with many types of disability, including autism, intellectual, physical and sensory disability, acquired brain injury and spinal injury. We also support people with mental health conditions or dementia. If you are not sure, call us and ask.',
+    },
+    {
+      id: 'getting-started',
+      question: 'How do I get started?',
+      answer: `Call us on ${siteConfig.phoneDisplay}. We listen to what matters to you, then agree together on the times and types of support you want.`,
+    },
+    {
       id: 'areas',
       question: 'Which areas do you cover?',
-      answer: `We support people across ${siteConfig.serviceArea}. Our office is based in ${siteConfig.officeSuburb}, Western Sydney.`,
+      answer: `We support people across ${siteConfig.serviceArea}. Our office is at ${siteConfig.officeAddress}.`,
     },
     {
       id: 'after-hours',
-      question: 'Do you offer support after hours?',
+      question: 'When are you open?',
       answer:
-        'Yes, after hours and 24/7 if required. Talk to us about what you need.',
+        'We are open 24 hours a day, 7 days a week, including overnight. Talk to us about the times you need support.',
       note: siteConfig.emergencyNotice,
     },
     {
@@ -205,10 +222,21 @@ export function getServicesFaq(): FaqItem[] {
       answer: registrationAnswer,
     },
     {
+      id: 'nursing',
+      question: 'Do you provide community nursing or high-intensity care?',
+      answer:
+        'Please call us to ask about availability. We will talk through what you need before we agree to any support.',
+    },
+    {
       id: 'third-party-contact',
       question: 'Can a family member or support coordinator contact you for me?',
       answer:
         'Yes, with your permission. A family member, carer or support coordinator is welcome to call us on your behalf.',
+    },
+    {
+      id: 'feedback',
+      question: 'How do I give feedback or make a complaint?',
+      answer: `Call us on ${siteConfig.phoneDisplay}, or see our Feedback and complaints page. You can also contact the ${siteConfig.ndisCommission.name} on ${siteConfig.ndisCommission.phoneDisplay}.`,
     },
   ];
 }

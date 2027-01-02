@@ -214,10 +214,10 @@ export function ContactPage() {
                 <div>
                   <h3 className="text-[1.125rem] font-bold text-[#491974]">Hours</h3>
                   <p className="mt-1 text-[1.0625rem] leading-[1.55] text-[#2A1140]">
-                    Office hours: {siteConfig.officeHours}
+                    {siteConfig.openingHours}.
                   </p>
                   <p className="mt-2 text-[1.0625rem] leading-[1.55] text-[#2A1140]">
-                    {siteConfig.supportHours}.
+                    Please call before you visit the office.
                   </p>
                   <p className="mt-2 text-[0.9375rem] leading-[1.5] text-[#5B4B6B]">
                     {siteConfig.emergencyNotice}
